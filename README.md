@@ -32,7 +32,7 @@ Requirements: Python 3.11+ with [uv](https://docs.astral.sh/uv/), Node.js 20.19+
 no paid service is needed.
 
 ```bash
-git clone https://github.com/23f2001127/kaya2-ers.git && cd kaya2-ers
+git clone https://github.com/bayesed-opinion/firstpower-risk-suite.git && cd firstpower-risk-suite
 uv sync
 (cd web && npm install)          # dashboard (optional)
 cp .env.example .env             # optional: defaults work as they are

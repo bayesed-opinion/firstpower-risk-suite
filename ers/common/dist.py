@@ -1,4 +1,4 @@
-"""Runtime distributions: one `Dist` class behind every `DurationDistribution` (T1.4, MD §6.4).
+"""Runtime distributions: one `Dist` class behind every `DurationDistribution`.
 
 Every uncertain duration in the suite is consumed through `ppf(u)`, so the copula in the simulator can drive
 any family with correlated uniforms. Families:

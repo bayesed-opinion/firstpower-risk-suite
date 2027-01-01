@@ -1,4 +1,4 @@
-"""Anti-hallucination guard and date checks (T3.1.3, MD §7.1 steps 3–4).
+"""Anti-hallucination guard and date checks.
 
 A quote is kept only if it occurs in the document: exact after whitespace normalization, or rapidfuzz
 partial_ratio ≥ 98 with the aligned span located. Dates: deterministic rules re-resolve relative and vague phrases

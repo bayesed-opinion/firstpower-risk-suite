@@ -1,4 +1,4 @@
-"""Risk metrics from simulated finish times (T3.4.4, MD §7.4)."""
+"""Risk metrics from simulated finish times."""
 
 from __future__ import annotations
 

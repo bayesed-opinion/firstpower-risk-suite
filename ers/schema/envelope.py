@@ -1,4 +1,4 @@
-"""Provenance, confidence and the response envelope every tool returns (MD §6.2, §6.6)."""
+"""Provenance, confidence and the response envelope every tool returns."""
 
 from __future__ import annotations
 
@@ -44,7 +44,7 @@ def require_provenance(provs: list[Provenance], owner: str) -> list[Provenance]:
 
 
 class HasProvenance(ERSModel):
-    """Mixin: a non-empty `provenance` list is mandatory (MD §8.1)."""
+    """Mixin: a non-empty `provenance` list is mandatory."""
 
     provenance: list[Provenance]
 

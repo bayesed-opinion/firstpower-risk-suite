@@ -1,4 +1,4 @@
-"""Per-stage log-linear ridge + empirical-Bayes manufacturer effect (T3.2.2, MD §7.2).
+"""Per-stage log-linear ridge + empirical-Bayes manufacturer effect.
 
     log y = β_cat + Σ_k β_k x_k + u_(manufacturer, category) + ε,   ε ~ N(0, σ²_cat)
 

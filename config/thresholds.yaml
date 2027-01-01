@@ -1,4 +1,4 @@
-# Confidence below these → needs_human (MD §8.2). Never hard-code these in code.
+# Confidence below these → needs_human. Never hard-code these in code.
 extractor: 0.6
 forecaster: 0.5
 reliability: 0.5

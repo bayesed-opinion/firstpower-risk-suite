@@ -1,4 +1,4 @@
-"""S5 Recovery & Chase Planner: service functions (T3.5.7, MD §7.5).
+"""S5 Recovery & Chase Planner: service functions.
 
     recommend_recovery(project, beliefs, activities, catalog, budget)  → Envelope[RecoveryPlan]
     plan_chases(project, beliefs, activities, catalog, call_budget)    → Envelope[list[ChaseItem]]

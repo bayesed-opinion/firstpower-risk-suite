@@ -1,4 +1,4 @@
-"""Vectorized Monte Carlo forward pass (T3.4.3, MD §7.4).
+"""Vectorized Monte Carlo forward pass.
 
     durations: D[:, j] = ppf_j(U[:, j]), U from the copula (each node keeps its own marginal)
     start_j  = max(earliest_j, max_{i ∈ pred(j)} finish_i + lag_ij)

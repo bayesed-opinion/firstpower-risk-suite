@@ -1,4 +1,4 @@
-"""`ers lint-data`: the "never make things up" data rules, checked mechanically (MD §8.3, plan §13).
+"""`ers lint-data`: the "never make things up" data rules, checked mechanically.
 
 Per generated world (visible files only; `_truth/` is never read here):
 * every vendor and the project are labelled `(synthetic)`;
@@ -18,7 +18,7 @@ from pathlib import Path
 
 import yaml
 
-FOOTER = "-- SYNTHETIC DOCUMENT FOR HACKATHON DEMO --"
+FOOTER = "-- SYNTHETIC DOCUMENT --"
 # Manufacturers of the equipment categories in the suite. Matched as whole words; the short ones case-sensitively.
 BRANDS = ["Siemens", "Schneider Electric", "Square D", "Eaton", "Caterpillar", "Cummins", "Vertiv", "Trane",
           "Carrier", "Hitachi Energy", "Mitsubishi Electric", "Kohler", "Rolls-Royce", "Daikin", "Johnson Controls",

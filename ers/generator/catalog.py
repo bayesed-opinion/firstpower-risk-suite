@@ -1,4 +1,4 @@
-"""Recovery-action offers and bids, each with a source document (T2.9, MD §9.3 step 8)."""
+"""Recovery-action offers and bids, each with a source document."""
 
 from __future__ import annotations
 

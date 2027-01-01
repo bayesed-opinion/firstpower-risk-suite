@@ -1,4 +1,4 @@
-"""Conjugate Normal-Inverse-Gamma slip model (T3.3.1, MD §7.3).
+"""Conjugate Normal-Inverse-Gamma slip model.
 
 Per vendor, every resolved promise k gives horizon h_k = p_k − t_k (> 0) and slip e_k = A_k − p_k. The model is
 
@@ -83,7 +83,7 @@ def raw_bias(x: np.ndarray, z: np.ndarray, w: np.ndarray) -> tuple[float, float,
 
 def empirical_prior(per_vendor: list[tuple[float, float, float, float]], a0: float, b0: float,
                     kappa0_default: float, min_vendors: int = 4) -> Prior:
-    """Empirical-Bayes prior from vendors' raw estimates [(b̂, var(b̂), σ̂², n_eff)] (MD §7.3: m0 = b̄_cat).
+    """Empirical-Bayes prior from vendors' raw estimates [(b̂, var(b̂), σ̂², n_eff)] (m0 = b̄_cat).
 
     m0 is the precision-free mean of the b̂ of vendors with n_eff ≥ 3 (vendors are the units).
     κ0 by method of moments: τ² = var(b̂) − mean(var(b̂)), κ0 = mean(σ̂²)/τ², clipped to [1, 2000];

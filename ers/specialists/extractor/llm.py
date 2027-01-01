@@ -1,4 +1,4 @@
-"""LLM structured extraction (T3.1.2, MD §7.1 step 2) and its offline test double (T3.1.7).
+"""LLM structured extraction and its offline test double.
 
 Claude via the Anthropic Python SDK: `client.beta.messages.parse(..., output_format=LLMExtractionBatch)` returns a
 Pydantic-validated batch. The system prompt is a constant (cacheable); the registry summary and the document go in

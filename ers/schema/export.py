@@ -1,4 +1,4 @@
-"""Export JSON Schemas for every model to schemas/<Model>.json (T1.3)."""
+"""Export JSON Schemas for every model to schemas/<Model>.json."""
 
 from __future__ import annotations
 

@@ -1,4 +1,4 @@
-"""In-progress stages: remaining duration y − e given y > e (T3.2.4, MD §7.2)."""
+"""In-progress stages: remaining duration y − e given y > e."""
 
 from __future__ import annotations
 

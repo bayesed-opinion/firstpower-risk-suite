@@ -1,4 +1,4 @@
-"""Human approval of spending / irreversible actions (T3.5.6, MD §7.5.5).
+"""Human approval of spending / irreversible actions.
 
 Any action with cost > 0 or reversible = False is PENDING_APPROVAL with a deterministic approval_id.
 `approve_action` records the decision once per idempotency key; an approved action becomes COMMITTED in state and

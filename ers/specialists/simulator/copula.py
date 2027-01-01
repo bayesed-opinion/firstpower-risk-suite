@@ -1,4 +1,4 @@
-"""One-factor-per-type Gaussian copula (MD §7.4).
+"""One-factor-per-type Gaussian copula.
 
     Z_j = Σ_f λ_{j,f} · G_f + sqrt(1 − Σ_f λ²_{j,f}) · ε_j,   G_f, ε_j ~ N(0, 1) iid
     U_j = Φ(Z_j)   →   d_j = ppf_j(U_j)   (each duration keeps its own marginal)
@@ -66,5 +66,5 @@ def implied_correlation(a: Mapping[str, float], b: Mapping[str, float]) -> float
 
 def sample_uniforms(n_scen: int, node_factors: Sequence[Mapping[str, float]], rng: np.random.Generator,
                     independent: bool = False) -> np.ndarray:
-    """U[n_scen, n_nodes] (T3.4.2 name): Z = G·Λᵀ + sqrt(1 − rowsum(Λ²))·ε, U = Φ(Z)."""
+    """U[n_scen, n_nodes]: Z = G·Λᵀ + sqrt(1 − rowsum(Λ²))·ε, U = Φ(Z)."""
     return correlated_uniforms(n_scen, node_factors, rng, independent)

@@ -1,4 +1,4 @@
-"""Distributions: the shared probabilistic currency (MD §6.4)."""
+"""Distributions: the shared probabilistic currency."""
 
 from __future__ import annotations
 

@@ -1,4 +1,4 @@
-"""Generate a full synthetic project world from a seed (T2.11, MD §9.2).
+"""Generate a full synthetic project world from a seed.
 
 The same seed gives byte-identical output. Visible files feed the engine; `_truth/` is read only by evals.
 """

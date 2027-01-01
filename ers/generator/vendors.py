@@ -1,4 +1,4 @@
-"""Synthetic vendor pool with hidden reliability truth (T2.3, MD §9.3 step 2)."""
+"""Synthetic vendor pool with hidden reliability truth."""
 
 from __future__ import annotations
 

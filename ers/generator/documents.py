@@ -1,4 +1,4 @@
-"""Render promise and status events into emails, call transcripts and vendor letters (T2.7–T2.8).
+"""Render promise and status events into emails, call transcripts and vendor letters.
 
 Every statement is rendered to a sentence first. That exact sentence is the truth label's quote and is inserted
 verbatim into the document, so `label.quote in document.text` always holds (asserted).

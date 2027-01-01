@@ -1,4 +1,4 @@
-"""Guarded file IO (T1.7). Hidden truth under `_truth/` is readable only by the eval harness."""
+"""Guarded file IO. Hidden truth under `_truth/` is readable only by the eval harness."""
 
 from __future__ import annotations
 

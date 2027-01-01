@@ -1,4 +1,4 @@
-"""`ers` command line (T0.5). Subcommands are filled in as each phase lands."""
+"""`ers` command line. Subcommands are filled in as each phase lands."""
 
 from __future__ import annotations
 

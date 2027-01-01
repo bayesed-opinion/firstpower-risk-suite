@@ -1,4 +1,4 @@
-"""What drives a forecast (T3.2.6, MD §7.2): multiplicative effects exp(β_k·x_k) on the fabrication median."""
+"""What drives a forecast: multiplicative effects exp(β_k·x_k) on the fabrication median."""
 
 from __future__ import annotations
 

@@ -1,4 +1,4 @@
-"""Event replayer (T4.3, MD §8.5): feeds `events/stream.jsonl` in timestamp order.
+"""Event replayer: feeds `events/stream.jsonl` in timestamp order.
 
 Each event is applied and marked processed in ONE transaction (crash-safe and idempotent: a processed event is
 never applied twice). After each simulated day (or week) with changes, `run_pipeline` runs as of that day.

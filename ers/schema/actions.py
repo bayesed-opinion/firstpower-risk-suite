@@ -1,4 +1,4 @@
-"""Actions, plans, chases, bids, awards, approvals (MD §6.7, §7.5, §7.6)."""
+"""Actions, plans, chases, bids, awards, approvals."""
 
 from __future__ import annotations
 

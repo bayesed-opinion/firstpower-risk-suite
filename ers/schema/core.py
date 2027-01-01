@@ -1,4 +1,4 @@
-"""Core entities: project, vendors, items, schedule (MD §6.1, §6.3)."""
+"""Core entities: project, vendors, items, schedule."""
 
 from __future__ import annotations
 

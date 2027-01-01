@@ -1,4 +1,4 @@
-"""`ers eval <name|all>` and the final report (T7.9): reports/final/{summary.md, summary.json, *.png}."""
+"""`ers eval <name|all>` and the final report: reports/final/{summary.md, summary.json, *.png}."""
 
 from __future__ import annotations
 

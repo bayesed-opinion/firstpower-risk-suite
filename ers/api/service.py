@@ -1,4 +1,4 @@
-"""Read models for the dashboard (T6.1): shape state + specialist outputs into page-ready Envelopes.
+"""Read models for the dashboard: shape state + specialist outputs into page-ready Envelopes.
 
 Every response is an Envelope (result, confidence, needs_human, provenance, warnings) so the UI can put a source
 popover on every number. Expensive derived views (beliefs, Gantt bands, the independent-mode comparison, the

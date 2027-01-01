@@ -1,4 +1,4 @@
-"""Audit log (T1.9, MD §8.6). Every tool call appends one row; secrets are never logged."""
+"""Audit log. Every tool call appends one row; secrets are never logged."""
 
 from __future__ import annotations
 

@@ -1,4 +1,4 @@
-"""Build `ItemBelief`s from S2 (outside view) and S3 (inside view) for the simulator (MD §5.3 steps 3–4).
+"""Build `ItemBelief`s from S2 (outside view) and S3 (inside view) for the simulator.
 
 Per item:
   * completed stages are fixed (ACTUAL);

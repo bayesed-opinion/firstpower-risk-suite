@@ -1,4 +1,4 @@
-"""Split conformal calibration on normalized log residuals, per category (Mondrian) (T3.2.3, MD §7.2).
+"""Split conformal calibration on normalized log residuals, per category (Mondrian).
 
     r_j = (log y_j − μ̂_j) / σ̂_j     on the calibration fold (split by project, not by row)
     upper knots (q > 0.5): the ⌈(n+1)·q⌉-th order statistic; lower knots (q < 0.5): the ⌊(n+1)·q⌋-th

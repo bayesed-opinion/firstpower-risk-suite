@@ -1,4 +1,4 @@
-"""Calibrated stage-duration distributions for feature rows (MD §7.2).
+"""Calibrated stage-duration distributions for feature rows.
 
     quantile_k = exp(μ̂ + r_k · σ̂)     r_k = conformal residual knot (Mondrian by category)
 

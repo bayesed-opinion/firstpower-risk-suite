@@ -1,4 +1,4 @@
-"""The pipeline (T4.2, MD §5.3): S1 on new documents → persist → S3 updates for resolved promises → beliefs → S4 →
+"""The pipeline: S1 on new documents → persist → S3 updates for resolved promises → beliefs → S4 →
 S5 (plan + chases) → persist the run.
 
 Idempotent: the run id is a hash of the inputs (as_of, items, evidence, posteriors, commitments, seed, settings);

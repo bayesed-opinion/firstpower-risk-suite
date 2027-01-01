@@ -1,8 +1,8 @@
-"""`ers-suite`: every specialist tool plus project-scoped tools over the state store (T5.3).
+"""`ers-suite`: every specialist tool plus project-scoped tools over the state store.
 
 Project tools take a `project_id` (a generated world under data/generated/<project_id>, initialized into state on
 first use) and answer from the stored evidence: the latest run, status, review queue, approvals, and convenience
-tools for the three questions a project manager (or Kaya's Amber agent) asks most.
+tools for the three questions a project manager asks most.
 """
 
 from datetime import datetime

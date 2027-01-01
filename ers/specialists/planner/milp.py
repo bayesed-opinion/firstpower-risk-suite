@@ -1,4 +1,4 @@
-"""Stage B: sample-average-approximation MILP (T3.5.3, MD §7.5.3).
+"""Stage B: sample-average-approximation MILP.
 
 Scenarios s = 1..K (durations pre-sampled, including every action's Bernoulli outcome).
     min  (c/K) Σ_s u_s + Σ_a cost_a y_a

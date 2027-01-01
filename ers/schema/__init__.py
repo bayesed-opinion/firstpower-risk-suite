@@ -1,4 +1,4 @@
-"""Shared Pydantic schema for the whole suite (MD §6). Import models from here."""
+"""Shared Pydantic schema for the whole suite. Import models from here."""
 
 from ers.schema.actions import (
     Action,

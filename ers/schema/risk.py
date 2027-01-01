@@ -1,4 +1,4 @@
-"""Beliefs, forecasts, reliability and energization risk (MD §6.7, §7.2–§7.4)."""
+"""Beliefs, forecasts, reliability and energization risk."""
 
 from __future__ import annotations
 

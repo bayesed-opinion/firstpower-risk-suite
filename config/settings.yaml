@@ -1,4 +1,4 @@
-# Engine defaults (MD §8.8). Everything here is an assumption we state in the README.
+# Engine defaults. Everything here is an assumption we state in the README.
 simulation: {n_scenarios: 10000, float32: true}
 copula: {loadings: {factory: 0.4, commodity: 0.25, logistics: 0.2}}
 shapley: {permutations: 200, scenarios: 2000, antithetic: true}

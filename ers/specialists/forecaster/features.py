@@ -1,4 +1,4 @@
-"""Design matrix for the log-linear stage-duration model (T3.2.1, MD §7.2).
+"""Design matrix for the log-linear stage-duration model.
 
 Columns: one-hot category (the per-category intercepts), custom_design, voltage_class (ordinal), rating_bucket
 (ordinal), log quantity, order quarter (centred; the market-tightness proxy), and shipping region one-hot

@@ -1,4 +1,4 @@
-"""E4 Attribution sanity: is the Shapley split right? (MD §10)
+"""E4 Attribution sanity: is the Shapley split right?
 
 1. Estimator vs exact: on held-out worlds, the top items (n ≤ 8) are players; exact enumeration over all 2^n
    coalitions (same scenarios) is compared with the production estimator (permutations, antithetic, CRN).

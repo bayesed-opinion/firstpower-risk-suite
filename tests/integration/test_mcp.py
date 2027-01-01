@@ -1,4 +1,4 @@
-"""T5.6: MCP smoke tests: list tools on every server and call each tool with fixtures (in process), plus one real
+"""MCP smoke tests: list tools on every server and call each tool with fixtures (in process), plus one real
 stdio round trip."""
 
 import asyncio

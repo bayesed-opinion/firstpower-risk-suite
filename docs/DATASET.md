@@ -1,6 +1,6 @@
 # Dataset: how the synthetic worlds are built
 
-Kaya's rules forbid confidential client data, and no public dataset of vendor promise histories exists.
+No public dataset of vendor promise histories exists.
 FirstPower therefore runs on **synthetic project worlds** produced by a seeded generator (`uv run ers generate --seed S`).
 Each world has a *visible* part (what a project team would have) and a *hidden truth* (`_truth/`) that only the
 evaluation harness may read. Market-level numbers come from cited public sources (`data/benchmarks/lead_times.yaml`).
@@ -12,7 +12,7 @@ Everything except the benchmark lead times:
 - vendors are `Vendor-A (synthetic)` … `Vendor-O (synthetic)`; contacts are role labels such as
   `Sales Rep A1 (synthetic)`; e-mail domains use the reserved `.example` TLD;
 - item descriptions are generic specs ("2.5 MW 4.16 kV diesel standby generator"), never model numbers;
-- every document ends with `-- SYNTHETIC DOCUMENT FOR HACKATHON DEMO --`;
+- every document ends with `-- SYNTHETIC DOCUMENT --`;
 - prices, delay cost per day and recovery budget are stated assumptions (below).
 
 ## Public benchmarks (market medians, order → on site)

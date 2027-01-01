@@ -1,4 +1,4 @@
-"""Documents, promise events, extraction results (MD §6.5, §7.1)."""
+"""Documents, promise events, extraction results."""
 
 from __future__ import annotations
 

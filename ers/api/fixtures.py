@@ -1,4 +1,4 @@
-"""Dump every dashboard GET response for one project to JSON files (T6.2).
+"""Dump every dashboard GET response for one project to JSON files.
 
 The web app reads these when started with `VITE_FIXTURES=1` (offline demo, UI work without the backend). File
 names mirror the routes: `projects.json`, `<pid>/status.json`, `<pid>/items/<item_id>.json`, ...

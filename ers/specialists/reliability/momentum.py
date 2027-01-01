@@ -1,4 +1,4 @@
-"""Revision momentum: a martingale test on a vendor's restated dates (T3.3.3, MD §7.3).
+"""Revision momentum: a martingale test on a vendor's restated dates.
 
 For each (item, milestone) the vendor restates its date over time. Revisions Δ_j = p_{j+1} − p_j are normalized by
 sqrt(gap between statements). An honest, well-informed forecaster's revisions have mean 0 and no autocorrelation.

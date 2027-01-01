@@ -1,4 +1,4 @@
-"""Promise Integrity Score and labels (T3.3.2, MD §7.3)."""
+"""Promise Integrity Score and labels."""
 
 from __future__ import annotations
 

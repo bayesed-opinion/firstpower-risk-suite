@@ -1,4 +1,4 @@
-"""T8.3: `ers demo` prepares a fresh world, fits on its history and stores a live run (no servers started)."""
+"""`ers demo` prepares a fresh world, fits on its history and stores a live run (no servers started)."""
 
 from ers.pipeline import demo as D
 

@@ -1,4 +1,4 @@
-"""S4 Energization Risk Simulator: service functions (T3.4.6, MD §7.4).
+"""S4 Energization Risk Simulator: service functions.
 
     simulate_energization(project, beliefs, activities, settings)  → Envelope[EnergizationRisk]
     attribute_risk(project, beliefs, activities, settings)         → Envelope[list[ItemRisk]]

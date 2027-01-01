@@ -1,4 +1,4 @@
-"""Project dependency graph (T3.4.1, MD §7.4).
+"""Project dependency graph.
 
 Nodes (time = days after as_of):
   dur     finish = max(earliest, max_pred(finish_pred + lag)) + d          d ~ the node's duration Dist

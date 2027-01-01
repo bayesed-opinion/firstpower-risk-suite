@@ -8,7 +8,7 @@ no model logic lives in a transport layer.
 
 ```text
                  ┌────────────────────────── clients ──────────────────────────────┐
-                 │ Amber / Claude Desktop / Claude Code        React dashboard (web/) │
+                 │ Claude Desktop / Claude Code                React dashboard (web/) │
                  └───────────────┬───────────────────────────────┬─────────────────┘
                                  │ MCP (stdio / Streamable HTTP)  │ REST + JSON (FastAPI, ers/api)
       ┌──────────────────────────▼──────────────────────┐ ┌──────▼──────────────────────────┐

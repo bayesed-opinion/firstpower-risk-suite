@@ -1,4 +1,4 @@
-"""Provenance constructors (T1.6). Every number the suite outputs carries one of these."""
+"""Provenance constructors. Every number the suite outputs carries one of these."""
 
 from __future__ import annotations
 

@@ -1,4 +1,4 @@
-"""True stage-duration model (T2.2, MD §9.3 step 3).
+"""True stage-duration model.
 
     log d_fab = ln(m_cat) + β_custom·custom + β_volt·volt + β_rating·rating + β_qty·ln(qty)
                 + market(order quarter) + u_(vendor,cat) + σ_cat · Z

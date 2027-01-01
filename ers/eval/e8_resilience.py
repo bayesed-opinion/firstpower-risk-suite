@@ -1,4 +1,4 @@
-"""E8 Resilience: does the system survive a crash mid-replay? (MD §10)
+"""E8 Resilience: does the system survive a crash mid-replay?
 
 Per world: replay the event stream week by week with auto-approval (so actions get committed), once without
 interruption and once killed at a random event (process exit, no clean-up) and restarted. The two final stores must

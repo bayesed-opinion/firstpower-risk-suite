@@ -1,4 +1,4 @@
-"""S2 Lead-Time Forecaster: service functions (T3.2.7, MD §7.2).
+"""S2 Lead-Time Forecaster: service functions.
 
     fit_forecaster(history_ref)                                  → Envelope[FitReport]
     forecast_lead_time(item, as_of, history, stage_status=None)  → Envelope[ItemForecast]

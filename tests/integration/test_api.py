@@ -1,4 +1,4 @@
-"""T6.1: dashboard API over a real pipeline run (tiny profile, rule extractor, temporary store)."""
+"""Dashboard API over a real pipeline run (tiny profile, rule extractor, temporary store)."""
 
 import json
 

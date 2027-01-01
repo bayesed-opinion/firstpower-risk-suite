@@ -1,4 +1,4 @@
-"""MCP plumbing shared by every FirstPower (ERS) server (T5.1).
+"""MCP plumbing shared by every FirstPower (ERS) server.
 
 Uses the official MCP Python SDK (`mcp` 2.x: `MCPServer`, formerly FastMCP). Every tool:
   * takes schema-typed arguments (inline objects, so it works without our database);

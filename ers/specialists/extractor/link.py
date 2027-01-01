@@ -1,4 +1,4 @@
-"""Record linking (T3.1.4, MD §7.1 step 5).
+"""Record linking.
 
     score = 1.00 exact tag | 0.95 PO number + line | 0.6·fuzzy(description) + 0.2·[vendor] + 0.2·[hall]
             (+0.1 VENDOR_CONTEXT when the sender's vendor has the item, +0.1 THREAD_CONTEXT when the item was

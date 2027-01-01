@@ -1,4 +1,4 @@
-"""Time-ordered future events for the replayer (T2.10, MD §9.3 step 7)."""
+"""Time-ordered future events for the replayer."""
 
 from __future__ import annotations
 

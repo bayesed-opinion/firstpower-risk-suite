@@ -1,4 +1,4 @@
-"""E1 Calibration: are our ranges honest? (MD §10)
+"""E1 Calibration: are our ranges honest?
 
 Three levels, all on held-out worlds (S2/S3 fitted on each world's own history, tested on its live project):
 

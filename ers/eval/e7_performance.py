@@ -1,4 +1,4 @@
-"""E7 Performance and cost: how fast and how cheap? (MD §10)
+"""E7 Performance and cost: how fast and how cheap?
 
 Runs sequentially (one process, so timings are not distorted by parallel work), on a few held-out worlds:
 * the full pipeline (fast and full profiles) with every tool call timed through the audit log;

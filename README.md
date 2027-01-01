@@ -2,15 +2,12 @@
 
 *Energization Risk Suite (ERS)*
 
-**Kaya already hears every vendor promise. FirstPower tells Amber which promises to believe, what each risk costs, and what
-to do next.**
-
 Six specialist agents, each its own MCP server, for the long-lead power and cooling equipment that decides when a
 data center energizes. They read vendor emails and call transcripts, learn how far each vendor's dates can be
 trusted, turn the whole project into a calibrated probability of energizing on time with a dollar cost of delay,
 and recommend which recovery actions to buy and which vendor to call today. Every number carries its source.
 
-Track 03 (Vertical Agents), Kaya AI Grand Challenge Edition 2, Student division. All project data is synthetic.
+All project data is synthetic. The project began as an entry to the Kaya AI Grand Challenge 2026.
 
 FirstPower is the product name; its engine is the Energization Risk Suite (ERS), which is why the Python package,
 the command line (`ers`) and the MCP servers (`ers-*`) carry that name.
@@ -23,7 +20,7 @@ the command line (`ers`) and the MCP servers (`ers-*`) carry that name.
 
 - [Quickstart](#quickstart) · [Connect as an MCP server](#connect-as-an-mcp-server) ·
   [The six specialists](#the-six-specialists) · [Models, cost and latency](#models-cost-and-latency-per-run) ·
-  [Data](#data) · [Evaluation](#evaluation-results) · [Rule compliance](#rule-compliance-checklist) ·
+  [Data](#data) · [Evaluation](#evaluation-results) ·
   [Assumptions and limitations](#assumptions-and-limitations) · [Architecture](docs/ARCHITECTURE.md)
 
 ## Quickstart
@@ -173,7 +170,7 @@ First fit of S2 + S3 on a world's history: 3.6 s (once per process). Per-tool la
 
 ## Data
 
-Kaya's rules forbid confidential client data, and no public dataset of vendor promise histories exists, so ERS runs
+No public dataset of vendor promise histories exists, so ERS runs
 on **synthetic project worlds** from a seeded generator. Each world has a visible part (what a project team would
 have: items, POs, schedule, vendor history, emails, call transcripts) and a hidden truth (`_truth/`: true durations,
 true vendor biases, planted shocks) that only `ers/eval` may read; a guard in `ers/common/io.py` enforces it.
@@ -227,37 +224,6 @@ What the passes do not show:
 - **E4:** on the generated projects the cost sits in one or two items, which makes the exact check nearly trivial;
   the 8-item stress networks are what test the estimator.
 
-## Rule compliance checklist
-
-**Track 03**
-
-| Rule | How FirstPower complies | Where |
-|---|---|---|
-| A suite of specialists procurement teams would use | Six specialists from award to energization; the output is an action list (whom to call today, what to approve, what it costs) | [specialists](#the-six-specialists) |
-| Specialists work together, each output feeding the next | S1 → S3 → S2 → S4 → S5/S6 through one shared format; `run_pipeline` | `ers/pipeline/run.py` |
-| Add specialists not on the list | S3 Promise Reliability and S5 Recovery & Chase are new | `ers/specialists/` |
-| Callable by another agent and works on its own | One MCP server per specialist plus `ers-suite`; every tool takes inline inputs | `ers/mcp_servers/` |
-| Structured input, structured output | Pydantic models, JSON Schema in `schemas/`, `Envelope` on every tool | `ers/schema/` |
-| Sources for every answer | `provenance` on every envelope, enforced by a validator; quotes carry the character span | `ers/common/provenance.py` |
-| Confidence score; hand off when unsure | Confidence from measured quantities (Monte Carlo error, posterior width, quote match), never an LLM's self-report; `needs_human` from thresholds in `config/` | `ers/common/envelope.py` |
-| Never make things up | Synthetic names labelled `(synthetic)`; no model numbers; quotes not found in the source are rejected (E6: 0%); the planner chooses only catalog actions | `ers lint-data`, `ers/specialists/planner/` |
-| No built-in answers; works on new inputs | Fresh worlds from any seed; `ers demo` regenerates and runs live; evals on held-out seeds | `ers/generator/` |
-| README, setup, models named, cost and time per run | This file; measured by E7 | [models](#models-cost-and-latency-per-run) |
-| Shared data formats | One schema package used by every specialist, the API and the dashboard (TypeScript types generated from it) | `ers/schema/`, `web/src/types/` |
-| Public sources and sample data, cited, dataset explained | `data/benchmarks/lead_times.yaml`, `docs/DATASET.md` | [data](#data) |
-
-**Every track**
-
-| Rule | Compliance |
-|---|---|
-| Structured output (JSON) | `Envelope` on every tool and API route |
-| Runs as an MCP server | Seven servers; stdio and Streamable HTTP |
-| Sources for every answer | Document and character span, call-transcript line, dataset row, URL, or model and inputs hash |
-| Confidence score and human hand-off | Every envelope; spending actions always need approval |
-| No invented vendors, products, model numbers or sources | As above |
-| README with simple setup | `uv sync` and `uv run ers demo` |
-| AI models named, with cost and response time | [Models, cost and latency](#models-cost-and-latency-per-run) |
-
 ## Assumptions and limitations
 
 **Assumptions**
@@ -294,11 +260,11 @@ web/            React dashboard (Vite, TypeScript, Tailwind, Recharts)
 schemas/        JSON Schema for every shared model
 data/           benchmarks (cited); generated/ worlds are created locally and not committed
 reports/        evaluation tables and figures (reports/final/ for the summary)
-docs/           ARCHITECTURE.md, DATASET.md, master document, plain-language guide
+docs/           ARCHITECTURE.md, DATASET.md, screenshots
 config/         thresholds and model settings
 tests/          unit and integration tests
 ```
 
-## Team
+## Author
 
-Antareep, Preeti and Muskan (Student division).
+Antareep Ghosh

@@ -1,4 +1,4 @@
-"""Evaluate action sets on a fixed scenario matrix (common random numbers) and out of sample (T3.5.4, MD §7.5.3).
+"""Evaluate action sets on a fixed scenario matrix (common random numbers) and out of sample.
 
 Per-scenario cost of a plan A:  c·max(0, T_E − D) + temp-power rental(A)  +  Σ_{a∈A} cost(a)
 """

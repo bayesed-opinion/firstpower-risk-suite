@@ -60,7 +60,7 @@ def test_label_quotes_are_substrings(world):
             n += 1
     assert n > 50
     for text in docs.values():
-        assert "SYNTHETIC DOCUMENT FOR HACKATHON DEMO" in text
+        assert "SYNTHETIC DOCUMENT" in text
 
 
 def test_history_depth(world):

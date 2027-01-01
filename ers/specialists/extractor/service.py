@@ -1,4 +1,4 @@
-"""S1 Evidence Extractor: service functions (T3.1.6, MD §7.1).
+"""S1 Evidence Extractor: service functions.
 
     extract_promises(documents, registry, thread_context=None) → Envelope[ExtractionResult]
     link_reference(text, registry)                             → Envelope[LinkResult]

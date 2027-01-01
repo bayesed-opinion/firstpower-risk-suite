@@ -1,4 +1,4 @@
-"""Vendor promise sequences (T2.5, MD §9.3 step 4).
+"""Vendor promise sequences.
 
 A vendor at time t with true remaining time R = A − t states a horizon h (promised date p = t + h) such that
 

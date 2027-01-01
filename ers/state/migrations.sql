@@ -1,4 +1,4 @@
--- ERS state store (MD §8.5). Entities are JSON blobs plus key columns.
+-- ERS state store. Entities are JSON blobs plus key columns.
 PRAGMA journal_mode = WAL;
 
 CREATE TABLE IF NOT EXISTS entities (

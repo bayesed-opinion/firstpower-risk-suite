@@ -1,4 +1,4 @@
-"""Fit every vendor's slip posterior from a resolved-promise table (MD §7.3).
+"""Fit every vendor's slip posterior from a resolved-promise table.
 
 The table is `history/promises.csv` (any compatible table works): project_id, item_id, vendor_id, stage,
 stated_at, promised_date, actual_date. Categories come from `history/orders.csv` (item → category) and, when

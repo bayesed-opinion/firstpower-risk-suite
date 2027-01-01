@@ -1,4 +1,4 @@
-"""Typed repository over the state store (T1.8)."""
+"""Typed repository over the state store."""
 
 from __future__ import annotations
 

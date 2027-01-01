@@ -1,4 +1,4 @@
-"""S3 Promise Reliability Scorer: service functions (T3.3.5, MD §7.3).
+"""S3 Promise Reliability Scorer: service functions.
 
     score_vendor(vendor_id, history)                     → Envelope[VendorReliability]
     adjust_promise(promise_event, history, as_of)        → Envelope[DateDistribution]

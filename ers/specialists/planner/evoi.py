@@ -1,4 +1,4 @@
-"""Chase planner: expected value of information of a vendor call (T3.5.5, MD §7.5.4).
+"""Chase planner: expected value of information of a vendor call.
 
     V0 = min_A E[cost | A]                       over a menu of plans around the current best plan A0
     For a call about item i:  R simulated answers y_r ("what the vendor would say"):

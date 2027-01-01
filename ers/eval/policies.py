@@ -1,7 +1,7 @@
 """Decision policies compared in E3/E5, all restricted to the project's catalog and budget.
 
 * B1 "tracker": expedite (or air-freight) the single item whose vendor-promised arrival is latest against its
-  required-on-job date (the spreadsheet heuristic, MD §10).
+  required-on-job date (the spreadsheet heuristic).
 * B2 "criticality": the same for the single item with the highest criticality index.
 * B3 "spend the budget": buy duration actions item by item in tracker order until the budget is gone.
 * ERS greedy / MILP / chosen: the planner's own solutions (chosen = best of the two out of sample).

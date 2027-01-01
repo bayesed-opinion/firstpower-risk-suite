@@ -1,4 +1,4 @@
-"""E3 Decision quality: do ERS's recommended actions save money on the TRUE future? (MD §10)
+"""E3 Decision quality: do ERS's recommended actions save money on the TRUE future?
 
 Per held-out world, every policy picks actions from the same catalog under the same budget at `as_of`; each plan
 is then scored on the realised future (true durations, true action outcomes): delay cost + spend + rental.

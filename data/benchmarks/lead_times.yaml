@@ -1,4 +1,4 @@
-# Public lead-time benchmarks (MD §9.4). Every number has a source + exact quote, or `assumption: true`.
+# Public lead-time benchmarks. Every number has a source + exact quote, or `assumption: true`.
 #
 # Interpretation (stated in README and DATASET.md):
 #   * `lead_time_median_weeks` = order placed → equipment on site.

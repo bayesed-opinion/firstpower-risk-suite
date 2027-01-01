@@ -1,4 +1,4 @@
-"""Shapley risk ownership (T3.4.5, MD §7.4; Gonçalves-Dosantos, García-Jurado & Costa).
+"""Shapley risk ownership (Gonçalves-Dosantos, García-Jurado & Costa).
 
     v(S) = E[L(X)] − E[L(X^S)]     X^S: items in S arrive exactly on plan, everything else random
     φ_i  = Shapley value of v      Σ_i φ_i = v(N) = E[L] − E[L | all items on plan]

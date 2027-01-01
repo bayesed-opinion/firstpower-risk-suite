@@ -1,4 +1,4 @@
-"""Inside view ⊕ outside view by quantile averaging (T3.3.4, MD §7.3).
+"""Inside view ⊕ outside view by quantile averaging.
 
     w = Var_out / (Var_in + Var_out)            more weight to the tighter view
     Q_fused(u) = w · Q_in(u) + (1 − w) · Q_out(u)
@@ -33,7 +33,7 @@ def fuse(inside: Dist, outside: Dist) -> tuple[Dist, float, float]:
 
 
 def agreement_factor(z: float, flag: float = 2.0, human: float = 3.0) -> float:
-    """c_agree from MD §7.3."""
+    """Agreement score c_agree."""
     if z <= flag:
         return 1.0
     if z <= human:

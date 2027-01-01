@@ -1,4 +1,4 @@
-"""Past completed orders and their promise sequences (T2.6): the training data for S2 and S3."""
+"""Past completed orders and their promise sequences: the training data for S2 and S3."""
 
 from __future__ import annotations
 

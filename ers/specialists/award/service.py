@@ -1,4 +1,4 @@
-"""S6 Risk-Adjusted Award (T3.6.1, MD §7.6).
+"""S6 Risk-Adjusted Award.
 
     For each bid b:
        inside   = S3.adjust_promise(quoted date, vendor_b)       (the vendor's track record)

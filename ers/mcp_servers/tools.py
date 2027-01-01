@@ -1,4 +1,4 @@
-"""Specialist MCP tools (T5.2, T5.4). Every tool accepts inline objects; training history is a path
+"""Specialist MCP tools. Every tool accepts inline objects; training history is a path
 (`history_ref`: a generated world folder, its `history/` folder, or a compatible CSV) defaulting to the demo world.
 Descriptions are written for an agent reader: when to use the tool, what goes in, what comes out."""
 

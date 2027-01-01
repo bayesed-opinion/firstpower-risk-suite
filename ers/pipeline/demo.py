@@ -1,4 +1,4 @@
-"""`ers demo --seed N` (T8.3): a fresh world, models fitted on its history, one live pipeline run, then the API.
+"""`ers demo --seed N`: a fresh world, models fitted on its history, one live pipeline run, then the API.
 
 Nothing is cached: the world is regenerated from the seed, S2/S3 are fitted in this process on the world's visible
 history, and the run goes into a demo store (`state/demo_<seed>.db`) that is wiped first. Optionally the replay

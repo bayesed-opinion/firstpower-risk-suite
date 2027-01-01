@@ -1,4 +1,4 @@
-"""Shared structures and constants for the synthetic world generator (MD §9).
+"""Shared structures and constants for the synthetic world generator.
 
 Everything here is the *hidden truth* side. The engine never imports this module.
 """
@@ -13,7 +13,7 @@ from ers.schema import Stage
 
 GENERATOR_VERSION = "gen-0.1.0"
 SYNTH = "(synthetic)"
-FOOTER = "-- SYNTHETIC DOCUMENT FOR HACKATHON DEMO --"
+FOOTER = "-- SYNTHETIC DOCUMENT --"
 
 WORLD_CATEGORIES: tuple[Cat, ...] = (
     Cat.MV_SWITCHGEAR, Cat.LV_SWITCHBOARD, Cat.UNIT_SUB_TRANSFORMER, Cat.POWER_TRANSFORMER,
@@ -37,7 +37,7 @@ REGIONS = ("DOMESTIC", "TRANSATLANTIC", "TRANSPACIFIC")
 CAMPUS_HALL = "Campus"
 CAMPUS_LETTER = "X"
 
-# Per-hall item counts (min, max) and the campus main transformers (MD §9.3, scaled to 30–60 items).
+# Per-hall item counts (min, max) and the campus main transformers (scaled to 30–60 items).
 HALL_COUNTS: dict[Cat, tuple[int, int]] = {
     Cat.MV_SWITCHGEAR: (1, 2), Cat.LV_SWITCHBOARD: (3, 5), Cat.UNIT_SUB_TRANSFORMER: (2, 3),
     Cat.GENERATOR: (3, 6), Cat.UPS: (3, 5), Cat.CHILLER: (2, 4), Cat.BUSWAY: (1, 1),

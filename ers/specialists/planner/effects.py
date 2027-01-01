@@ -1,4 +1,4 @@
-"""Action effect models on the per-scenario duration matrix (T3.5.1, MD §7.5.2).
+"""Action effect models on the per-scenario duration matrix.
 
 | kind        | effect in each scenario                                                                      |
 |-------------|----------------------------------------------------------------------------------------------|

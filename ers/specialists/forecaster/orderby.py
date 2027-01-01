@@ -1,4 +1,4 @@
-"""Probabilistic order-by date (T3.2.5, MD §7.2).
+"""Probabilistic order-by date.
 
     chain = Σ durations SUBMITTAL_PREP … SHIPPING   (Monte Carlo, N = 20 000, seeded)
     order_by(α) = ROJ − Q_chain(α)

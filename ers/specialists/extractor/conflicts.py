@@ -1,4 +1,4 @@
-"""Conflict detection (T3.1.5, MD §7.1 step 6): same (item, stage), different documents within 7 days, dates more
+"""Conflict detection: same (item, stage), different documents within 7 days, dates more
 than 7 days apart → both flagged CONFLICT. Neither is discarded."""
 
 from __future__ import annotations

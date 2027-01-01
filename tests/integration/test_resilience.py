@@ -1,4 +1,4 @@
-"""E8 / T4.4: kill the replayer mid-run, restart, and get exactly the state of an uninterrupted run."""
+"""E8: kill the replayer mid-run, restart, and get exactly the state of an uninterrupted run."""
 
 import os
 import subprocess

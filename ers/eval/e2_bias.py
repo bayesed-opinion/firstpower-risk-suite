@@ -1,4 +1,4 @@
-"""E2 Bias recovery: does S3 learn each vendor's true schedule bias? (MD §10)
+"""E2 Bias recovery: does S3 learn each vendor's true schedule bias?
 
 Per held-out world, S3 is fitted on the world's visible history only; we compare each vendor's posterior mean bias
 with the generator's true `b_v`, the S3 label with the label implied by the true bias (|b| ≤ tol → RELIABLE,

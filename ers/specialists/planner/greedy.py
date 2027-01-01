@@ -1,4 +1,4 @@
-"""Stage A: greedy action selection with common random numbers (T3.5.2, MD §7.5.3).
+"""Stage A: greedy action selection with common random numbers.
 
     A = ∅
     repeat: gain(a) = E[L | A] − E[L | A ∪ {a}] − cost(a)  for feasible a (budget, exclusive groups)

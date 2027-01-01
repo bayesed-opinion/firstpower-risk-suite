@@ -1,4 +1,4 @@
-"""Date helpers (T1.5). Internally time is float days relative to an anchor (usually as_of)."""
+"""Date helpers. Internally time is float days relative to an anchor (usually as_of)."""
 
 from __future__ import annotations
 

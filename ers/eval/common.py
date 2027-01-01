@@ -1,4 +1,4 @@
-"""Shared evaluation harness (Phase 7, MD §10). The only package allowed to read `_truth/`.
+"""Shared evaluation harness. The only package allowed to read `_truth/`.
 
 * Held-out worlds are generated once per seed into `data/eval/worlds/proj_<seed>` (deterministic generator).
 * Each eval computes one JSON result per seed in a process pool, cached in `reports/<eval>/seeds/<seed>.json`

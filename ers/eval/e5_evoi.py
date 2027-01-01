@@ -1,4 +1,4 @@
-"""E5 Value of information: do we call the right vendors? (MD §10)
+"""E5 Value of information: do we call the right vendors?
 
 With a budget of k calls at `as_of`, each policy picks which items to ask about; an answer is honest (the item's
 true remaining stage durations). ERS then re-plans with those answers (same catalog, budget, seed) and the plan is

@@ -1,4 +1,4 @@
-"""FastAPI backend for the dashboard (T6.1, MD §11). Thin routes over `ers.api.service.ProjectAPI`.
+"""FastAPI backend for the dashboard. Thin routes over `ers.api.service.ProjectAPI`.
 
 Every response body is an Envelope. Unknown ids → 404, bad parameters → 422, anything else → 500 with the error
 text (never a stack trace). Writes (run, approve, resolve, ingest) are serialized.

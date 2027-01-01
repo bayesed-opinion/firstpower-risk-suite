@@ -1,4 +1,4 @@
-"""Deterministic pre-pass (T3.1.1, MD §7.1 step 1).
+"""Deterministic pre-pass.
 
 Whitespace normalization with an offset map back to the original text, regex candidates for item tags, PO numbers
 and PO lines, transcript timestamps, and date-like strings (dateparser, with the message date as relative base).

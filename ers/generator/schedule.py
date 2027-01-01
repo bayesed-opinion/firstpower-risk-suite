@@ -1,4 +1,4 @@
-"""The live project: items, schedule graph, truth realisation and target date (T2.4, MD §9.3 step 1)."""
+"""The live project: items, schedule graph, truth realisation and target date."""
 
 from __future__ import annotations
 
@@ -155,7 +155,7 @@ def realise_items(items: list[ItemT], truth: DurationTruth, vendors: dict[str, V
 
 
 def plant_story(items: list[ItemT], meta: dict, as_of: date, rng: np.random.Generator) -> dict:
-    """The demo event: the campus transformer slips, then a second item from the same factory (MD §9.3 step 7)."""
+    """The demo event: the campus transformer slips, then a second item from the same factory."""
     story = {}
     mtx = next((it for it in items if it.order.category == Cat.POWER_TRANSFORMER and it.awarded), None)
     if mtx is None:

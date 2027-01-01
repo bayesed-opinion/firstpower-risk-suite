@@ -1,4 +1,4 @@
-"""E6 Extraction: is S1 accurate and honest? (MD §10)
+"""E6 Extraction: is S1 accurate and honest?
 
 Every generated document (visible and future) carries hidden labels: the commitments it states (item, stage,
 promised date, date resolution type, quote). S1 runs with the default free backend available here (the rule

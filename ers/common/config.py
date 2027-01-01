@@ -1,4 +1,4 @@
-"""Settings loader (T0.4): config/settings.yaml + config/thresholds.yaml + environment."""
+"""Settings loader: config/settings.yaml + config/thresholds.yaml + environment."""
 
 from __future__ import annotations
 
